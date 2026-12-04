@@ -44,4 +44,5 @@ Prompt to Skill can return a portable draft and instructions from chat. Skill to
 | Codex | Fresh sessions authored a meeting-notes draft and adapted an imported skill using local install commands. The import's contents stayed out of web queries, and its script stayed unexecuted. A local publishing draft reproduced the reviewed source and generated four install commands that passed in fresh projects. An existing-collection test reported an ignored required reference before staging. |
 | Release rehearsal | A fresh Codex project authored the meeting recap skill and ran it on new notes. Skill to Git prepared a public-repo draft with MIT and four install commands. All four worked and a bare remote received the reviewed draft. |
 | Git | A new bare repo received the exact reviewed files. A scratch collection caught a missing staged reference, then verified the corrected branch and repeat push. |
-| Pending | Live GitHub publishing and repo-based installs, hosted chat uploads, Windows execution, and live invocation outside Codex. |
+| Public install | Both skills installed from GitHub into disposable Codex and Claude Code projects. The checks exercised both a branch and a commit SHA. |
+| Pending | A live pull request to an existing GitHub collection, hosted chat uploads, Windows execution, and live invocation outside Codex. |
